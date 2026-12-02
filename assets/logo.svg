@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6FF3D"/>
+      <stop offset="55%" stop-color="#D4FF00"/>
+      <stop offset="100%" stop-color="#A8E000"/>
+    </linearGradient>
+    <radialGradient id="glowOverlay" cx="30%" cy="22%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="darkMark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1014"/>
+      <stop offset="100%" stop-color="#050708"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed safe background for maskable & adaptive Android icons -->
+  <rect width="512" height="512" rx="116" fill="url(#bgGrad)"/>
+  <rect width="512" height="512" rx="116" fill="url(#glowOverlay)"/>
+  <rect x="10" y="10" width="492" height="492" rx="108" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="4"/>
+
+  <!-- Motion Cinema Frame Brackets -->
+  <path d="M138 188 V152 C138 143 145 136 154 136 H190" fill="none" stroke="url(#darkMark)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M322 136 H358 C367 136 374 143 374 152 V188" fill="none" stroke="url(#darkMark)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M138 324 V360 C138 369 145 376 154 376 H190" fill="none" stroke="url(#darkMark)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M322 376 H358 C367 376 374 369 374 360 V324" fill="none" stroke="url(#darkMark)" stroke-width="22" stroke-linecap="round"/>
+
+  <!-- Motion Trajectory Arc -->
+  <path d="M168 308 C200 342 308 348 348 294" fill="none" stroke="url(#darkMark)" stroke-width="14" stroke-linecap="round" stroke-opacity="0.35" stroke-dasharray="10 18"/>
+
+  <!-- Central AI Sparkle + Play Motion Core -->
+  <path d="M242 152 C246 212 270 236 330 240 C270 244 246 268 242 328 C238 268 214 244 154 240 C214 236 238 212 242 152 Z" fill="url(#darkMark)"/>
+
+  <!-- Secondary Accent AI Sparkle -->
+  <path d="M332 162 C334 182 342 190 362 192 C342 194 334 202 332 222 C330 202 322 194 302 192 C322 190 330 182 332 162 Z" fill="url(#darkMark)"/>
+
+  <!-- Micro Play/Motion Node -->
+  <circle cx="176" cy="306" r="14" fill="url(#darkMark)"/>
+</svg>

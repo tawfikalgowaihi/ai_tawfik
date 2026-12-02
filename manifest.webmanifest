@@ -1,0 +1,35 @@
+{
+  "id": "ai_tawfik_pwa",
+  "name": "ai_tawfik — منصة نقل الحركة بالذكاء الاصطناعي",
+  "short_name": "ai_tawfik",
+  "description": "اصنع فيديوهات سينمائية وإعلانية بنفس حركة أي ترند بدقة 1080p و60fps — تطوير توفيق سعيد يسلم الجويحي.",
+  "start_url": "/ai_tawfik/",
+  "scope": "/ai_tawfik/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07090C",
+  "theme_color": "#080A0D",
+  "dir": "rtl",
+  "lang": "ar",
+  "categories": ["photo", "video", "productivity", "business"],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

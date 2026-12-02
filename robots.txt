@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tawfikalgowaihi.github.io/ai_tawfik/sitemap.xml
